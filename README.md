@@ -67,7 +67,7 @@ Click the notch to open the full panel (820×320) with:
 
 ### Build from source
 ```bash
-git clone https://github.com/YOUR_USERNAME/NotchPlay.git
+git clone https://github.com/KiroDsc/NotchPlay.git
 cd NotchPlay
 chmod +x build.sh
 ./build.sh
