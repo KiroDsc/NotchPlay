@@ -1,0 +1,33 @@
+# Build
+.build/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+build/
+
+# App bundle (artifact de build, on ne commit pas)
+NotchPlay.app/
+
+# Swift package
+Package.resolved
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# nano/editor swap
+*.swp
+*.swo
+*~
+*.save
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
