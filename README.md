@@ -1,4 +1,9 @@
+
 # NotchPlay
+
+> Turn your MacBook notch into something useful.
+
+https://github.com/user-attachments/assets/afb08b2a-9d22-4fcf-a6ab-ca84d34f7cbe
 
 A free, open-source alternative to [Notchy](https://lo.cafe/notchnook) / NotchNook / boring.notch for macOS. Turns your MacBook's notch into an interactive hub: music player, timer with Horloge sync, Pomodoro, notes, clipboard history, system monitoring, devtools and more.
 
